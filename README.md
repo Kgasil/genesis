@@ -23,6 +23,9 @@
 *Learn with rigor. Build with purpose.*  
 *by K&G Vision*
 
+**Finalidade educacional / Educational purpose:** O Genesis destina-se prioritariamente à capacitação interna e ao estudo autônomo da equipe K&G Vision, bem como à complementação de estudos. Não é instituição de ensino, não oferece cursos formais, diplomas ou certificados; as horas são estimativas de estudo, não carga horária certificada. / Genesis primarily supports internal skills development and independent study by the K&G Vision team, as well as supplementary learning. It is not an educational institution and offers no formal courses, diplomas or certificates; study hours are estimates, not certified hours.
+
+
 [Portal](https://kgasil.github.io/genesis/) · [Português](#português) · [English](#english)
 
 > **Marco 1.0 — Acervo editorial e biblioteca pública / Editorial collection and public library.** 75 PDFs privados, 3.277 páginas, 60 volumes, 10 guias e 5 complementos; 11 áreas públicas com leituras e demonstrações. Não é curso ou certificação; a conclusão editorial não equivale à conclusão dos estudos.
