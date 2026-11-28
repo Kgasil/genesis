@@ -30,44 +30,44 @@ Cada volume: alvo de 50 páginas de conteúdo efetivo; ADM01–ADM03 têm meta d
 | F05 | Custos, Precificação e Margem de Contribuição | Costs, pricing and contribution margin | 50 | Edição revisada 0.3 (50 p.), 75/100 provisório, não homologada |
 | F06 | Planejamento Financeiro e Orçamento Empresarial | Financial planning and budgeting | 50 | Edição revisada 0.3 (50 p.), 75/100 provisório, não homologada |
 | F07 | Investimentos, Riscos e Mercado Financeiro | Investments, risks and financial markets | 50 | Edição revisada 0.3 (50 p.), 75/100 provisório, não homologada |
-| F08 | Finanças Corporativas e Estrutura de Capital | Corporate finance and capital structure | 50 | Edição de trabalho (50 p.), revisão pendente |
-| F09 | Valuation, Viabilidade Econômica e Projetos | Valuation, feasibility and projects | 50 | Edição de trabalho (50 p.), revisão pendente |
-| F10 | Estratégia Financeira e Gestão de Empresas | Financial strategy and business management | 50 | Edição de trabalho (50 p.), revisão pendente |
+| F08 | Finanças Corporativas e Estrutura de Capital | Corporate finance and capital structure | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| F09 | Valuation, Viabilidade Econômica e Projetos | Valuation, feasibility and projects | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| F10 | Estratégia Financeira e Gestão de Empresas | Financial strategy and business management | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
 
 ## Contabilidade e Controladoria / Accounting & Controllership — 500h
 
 | ID | Tema | Topic | Horas | Estado |
 |---|---|---|---:|---|
-| A01 | Fundamentos da Contabilidade | Accounting fundamentals | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A02 | Patrimônio, Contas e Partidas Dobradas | Accounts, equity and double-entry bookkeeping | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A03 | Balanço Patrimonial e Demonstrações Contábeis | Balance sheet and financial statements | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A04 | DRE e Análise de Resultados | Income statement and performance analysis | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A05 | Contabilidade de Custos | Cost accounting | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A06 | Contabilidade Gerencial | Managerial accounting | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A07 | Contabilidade Tributária no Brasil | Brazilian tax accounting | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A08 | Contabilidade Societária e Normas Contábeis | Corporate accounting and accounting standards | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A09 | Auditoria, Controles Internos e Compliance | Audit, internal controls and compliance | 50 | Edição de trabalho (50 p.), revisão pendente |
-| A10 | Controladoria e Gestão Estratégica | Controllership and strategic management | 50 | Edição de trabalho (50 p.), revisão pendente |
+| A01 | Fundamentos da Contabilidade | Accounting fundamentals | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A02 | Patrimônio, Contas e Partidas Dobradas | Accounts, equity and double-entry bookkeeping | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A03 | Balanço Patrimonial e Demonstrações Contábeis | Balance sheet and financial statements | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A04 | DRE e Análise de Resultados | Income statement and performance analysis | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A05 | Contabilidade de Custos | Cost accounting | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A06 | Contabilidade Gerencial | Managerial accounting | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A07 | Contabilidade Tributária no Brasil | Brazilian tax accounting | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A08 | Contabilidade Societária e Normas Contábeis | Corporate accounting and accounting standards | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A09 | Auditoria, Controles Internos e Compliance | Audit, internal controls and compliance | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| A10 | Controladoria e Gestão Estratégica | Controllership and strategic management | 50 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
 
 ## Administração / Business Administration — 300h
 
 | ID | Tema | Topic | Horas | Estado |
 |---|---|---|---:|---|
-| ADM01 | Fundamentos da Administração | Management fundamentals | 60 | Edição de trabalho (51 p.), revisão pendente |
-| ADM02 | Gestão de Pessoas e Liderança | People management and leadership | 60 | Edição de trabalho (51 p.), revisão pendente |
-| ADM03 | Gestão de Operações e Processos | Operations and process management | 60 | Edição de trabalho (51 p.), revisão pendente |
-| ADM04 | Estratégia e Empreendedorismo | Strategy and entrepreneurship | 60 | Edição de trabalho (50 p.), revisão pendente |
-| ADM05 | Governança e Gestão Empresarial Integrada | Governance and integrated management | 60 | Edição de trabalho (50 p.), revisão pendente |
+| ADM01 | Fundamentos da Administração | Management fundamentals | 60 | Edição de trabalho (51 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| ADM02 | Gestão de Pessoas e Liderança | People management and leadership | 60 | Edição de trabalho (51 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| ADM03 | Gestão de Operações e Processos | Operations and process management | 60 | Edição de trabalho (51 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| ADM04 | Estratégia e Empreendedorismo | Strategy and entrepreneurship | 60 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| ADM05 | Governança e Gestão Empresarial Integrada | Governance and integrated management | 60 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
 
 ## Competências Estratégicas e Profissionais / Strategic and Professional Skills — 200h
 
 | ID | Tema | Topic | Horas | Estado |
 |---|---|---|---:|---|
-| E01 | Marketing Estratégico e Digital | Strategic and Digital Marketing | 40 | Edição de trabalho (50 p.), revisão pendente |
-| E02 | Gestão de Projetos e Produtos | Project and Product Management | 40 | Edição de trabalho (50 p.), revisão pendente |
-| E03 | Direito Empresarial e Contratos | Business Law and Contracts | 40 | Edição de trabalho (50 p.), revisão pendente |
-| E04 | Compras, Suprimentos e Logística | Procurement, Supply Chain and Logistics | 40 | Edição de trabalho (50 p.), revisão pendente |
-| E05 | Customer Success e Experiência do Cliente | Customer Success and Customer Experience | 40 | Edição de trabalho (50 p.), revisão pendente |
+| E01 | Marketing Estratégico e Digital | Strategic and Digital Marketing | 40 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| E02 | Gestão de Projetos e Produtos | Project and Product Management | 40 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| E03 | Direito Empresarial e Contratos | Business Law and Contracts | 40 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| E04 | Compras, Suprimentos e Logística | Procurement, Supply Chain and Logistics | 40 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
+| E05 | Customer Success e Experiência do Cliente | Customer Success and Customer Experience | 40 | Edição de trabalho (50 p.), revisão textual/matemática de escopo limitado registrada; correções não aplicadas; não homologada / limited review recorded; corrections not applied; not approved |
 
 ## Inventário de páginas (metas, não produção)
 
@@ -125,3 +125,16 @@ C01–C03 revisão 0.5: 150 páginas preservadas, nove alteradas, 141 com render
 ## Marco 04 — Experiência de aprendizagem
 
 Homologações repetitivas suspensas por decisão do idealizador em 28/11/2026; 17/40 trabalhados e 0/40 homologados. Notas e bloqueios preservados. [Jornada de aprendizagem](../jornada.html), [documentação](learning-journey.md). Nenhuma nova carga nominal ou PDF integral publicado.
+
+
+## Fechamento do ciclo editorial / Editorial cycle close — 28/11/2026
+
+Produção editorial inicial concluída: 115 PDFs privados, 5.280 páginas, 100 disciplinas planejadas e 6.000 horas nominais de estudo. Capacitação interna da equipe K&G Vision e complementação de estudos; biblioteca pública gratuita, sem cursos formais, certificados ou diplomas.
+
+Initial editorial production complete: 115 private PDFs, 5,280 pages, 100 planned subjects and 6,000 nominal study hours. Internal K&G Vision team development and supplementary learning; free public library, no formal courses, certificates or diplomas.
+
+Fechamento deste ciclo (28/11/2026): 17 volumes complementares anteriormente trabalhados e 23 examinados em revisão textual e matemática de escopo limitado (F08–F10, A01–A10, ADM01–ADM05, E01–E05). 40/40 abrangidos em escopos distintos; 0/40 homologados. Correções propostas nos 23 ainda não aplicadas aos PDFs privados por restrição de acesso. Revisões integrais, oficinas e validação independente pendentes; acervo tecnológico original não revalidado.
+
+Cycle close (28 November 2026): 17 complementary volumes previously worked on and 23 examined through limited-scope textual and mathematical review (F08–F10, A01–A10, ADM01–ADM05, E01–E05). 40/40 covered at different scopes; 0/40 academically approved. Proposed corrections to the 23 PDFs have not been applied due to access restrictions. Full reviews, workshops and independent validation remain pending; original technology collection not revalidated.
+
+Nenhum PDF privado ou binário pendente publicado. Esta atualização encerra o ciclo de acompanhamento público, não a revisão acadêmica integral. / No private PDF or pending binary published. This update closes the public status cycle, not the full academic review.
