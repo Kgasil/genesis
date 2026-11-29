@@ -34,7 +34,7 @@
 
 ## Marco 02 — Business & Management (em desenvolvimento / in development)
 
-[**Biblioteca de Negócios e Gestão / Business & Management library**](https://kgasil.github.io/genesis/business.html) — cinco pastas de área, 13 módulos e 40 disciplinas com introduções e resumos públicos bilíngues. / Five area folders, 13 module folders and 40 subjects with bilingual public introductions and summaries.
+[**Biblioteca de Negócios e Gestão / Business & Management library**](https://kgasil.github.io/genesis/business.html) — cinco pastas de área, 15 módulos e 40 disciplinas com introduções e resumos públicos bilíngues. / Five area folders, 15 module folders and 40 subjects with bilingual public introductions and summaries.
 
 [Comercial e Vendas / Sales](https://kgasil.github.io/genesis/business.html#comercial) · [Finanças e Economia / Finance & Economics](https://kgasil.github.io/genesis/business.html#financas) · [Contabilidade e Controladoria / Accounting & Controllership](https://kgasil.github.io/genesis/business.html#contabilidade) · [Administração / Management](https://kgasil.github.io/genesis/business.html#administracao) · [Competências Estratégicas / Strategic Skills](https://kgasil.github.io/genesis/business.html#competencias)
 
